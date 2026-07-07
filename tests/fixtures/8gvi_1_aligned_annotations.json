@@ -1,0 +1,91 @@
+[
+  {
+    "tcr_id": "8gvi_1_aligned_0",
+    "tcr_type": "abTCR",
+    "chains": {
+      "VA": {
+        "chain_id": "A",
+        "v_gene": "TRAV8-3*01",
+        "j_gene": "TRAJ10*01",
+        "species": "human",
+        "sequence": "QSVTQPDIHITVSEGASLELRCNYSYGATPYLFWYVQSPGQGLQLLLKYFSGDTLVQGIKGFEAEFKRSQSSFNLRKPSVHWSDAAEYFCAVVFTGGGNKLTFGTGTQLKVELNIQNPDPAVYQLRDSKSSDKSVCLFTDFDSQTNVSQSKDSDVYITDKCVLDMRSMDFKSNSAVAWSNKSDFACANAFNNSIIPEDTFFPS",
+        "cdr1": {
+          "sequence": "YGATPY",
+          "start": "27",
+          "end": "38"
+        },
+        "cdr2": {
+          "sequence": "YFSGDTLV",
+          "start": "56",
+          "end": "65"
+        },
+        "cdr3": {
+          "sequence": "AVVFTGGGNKLT",
+          "start": "105",
+          "end": "117"
+        }
+      },
+      "VB": {
+        "chain_id": "B",
+        "v_gene": "TRBV7-9*03",
+        "j_gene": "TRBJ2-5*01",
+        "species": "human",
+        "sequence": "TGVSQDPRHKITKRGQNVTFRCDPISEHNRLYWYRQTLGQGPEFLTYFQNEAQLEKSRLLSDRFSAERPKGSFSTLEIQRTEQGDSAMYLCASSLRDRVPETQYFGPGTRLLVLEDLKNVFPPEVAVFEPSEAEISHTQKATLVCLATGFYPDHVELSWWVNGKEVHSGVCTDPQPLKEQPALSRYALSSRLRVSATFWQNPRNHFRCQVQFYGLSENDEWTQDRAKPVTQIVSAEAWGRA",
+        "cdr1": {
+          "sequence": "SEHNR",
+          "start": "27",
+          "end": "38"
+        },
+        "cdr2": {
+          "sequence": "FQNEAQ",
+          "start": "56",
+          "end": "65"
+        },
+        "cdr3": {
+          "sequence": "ASSLRDRVPETQY",
+          "start": "105",
+          "end": "117"
+        }
+      }
+    },
+    "mhc": {
+      "present": true,
+      "type": "MH1",
+      "chains": {
+        "H": {
+          "GA1": {
+            "allele": "HLA-A*2402",
+            "species": "human"
+          }
+        },
+        "L": {
+          "B2M": {
+            "allele": "B2M*01",
+            "species": "human"
+          }
+        }
+      }
+    },
+    "antigen": {
+      "present": true,
+      "chain_id": "P",
+      "sequence": "RYPLTFGW"
+    },
+    "geometry": {
+      "interdomain_angles": {
+        "BA": -55.90519759040577,
+        "BC1": 123.58324688879449,
+        "AC1": 74.88462649177468,
+        "BC2": 84.26368301065534,
+        "AC2": 100.87337719619187,
+        "dc": 15.851962330115073
+      },
+      "docking": {
+        "scanning_angle": 79.4868196697422,
+        "pitch_angle": 6.31356964822609,
+        "polarity": 0,
+        "mode": "com"
+      }
+    }
+  }
+]

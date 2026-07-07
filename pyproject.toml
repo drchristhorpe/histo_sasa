@@ -1,0 +1,26 @@
+[project]
+name = "histo-sasa"
+version = "0.1.0"
+description = "Compute buried surface area (BSA) between two selections of a 3D biological structure using Biopython's Shrake-Rupley SASA."
+readme = "README.md"
+authors = [
+    { name = "Chris Thorpe", email = "33100149+drchristhorpe@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "biopython>=1.85",
+    "click>=8.1",
+    "rich>=13.7",
+]
+
+[project.scripts]
+histo-sasa = "histo_sasa.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.28,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
